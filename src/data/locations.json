@@ -1,0 +1,282 @@
+[
+  {
+    "id": "loc_001",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Magdeburg.jpg?width=1200",
+    "lat": 52.1315889,
+    "lng": 11.6399609,
+    "attribution": "Wikimedia Commons / Magdeburg"
+  },
+  {
+    "id": "loc_002",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milano%2C%20Duomo%20with%20Milan%20Cathedral%20and%20Galleria%20Vittorio%20Emanuele%20II%2C%202016.jpg?width=1200",
+    "lat": 45.466944444,
+    "lng": 9.19,
+    "attribution": "Wikimedia Commons / Milan"
+  },
+  {
+    "id": "loc_003",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Tbilisi%20from%20Tabori%20Church%202023-10-08-2.jpg?width=1200",
+    "lat": 41.7225,
+    "lng": 44.7925,
+    "attribution": "Wikimedia Commons / Tbilisi"
+  },
+  {
+    "id": "loc_004",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abakan%20017.jpg?width=1200",
+    "lat": 53.716666666,
+    "lng": 91.416666666,
+    "attribution": "Wikimedia Commons / Abakan"
+  },
+  {
+    "id": "loc_005",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Celje%202016.jpg?width=1200",
+    "lat": 46.22909194,
+    "lng": 15.264128741,
+    "attribution": "Wikimedia Commons / Celje"
+  },
+  {
+    "id": "loc_006",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic%20view%20of%20Taj%20Palace%20Hotel%20and%20Taj%20Tower%20with%20the%20iconic%20Gateway%20of%20India%20in%20the%20background%20%28cropped%29.jpg?width=1200",
+    "lat": 19.075833333,
+    "lng": 72.8775,
+    "attribution": "Wikimedia Commons / Mumbai"
+  },
+  {
+    "id": "loc_007",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-05%20W%C4%85chock%20%2814%29.jpg?width=1200",
+    "lat": 51.074166666,
+    "lng": 21.013611111,
+    "attribution": "Wikimedia Commons / Wąchock"
+  },
+  {
+    "id": "loc_008",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2021-07-28%20Ljubljana-0881.jpg?width=1200",
+    "lat": 46.051388888,
+    "lng": 14.506111111,
+    "attribution": "Wikimedia Commons / Ljubljana"
+  },
+  {
+    "id": "loc_009",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piran%20old%20town.jpg?width=1200",
+    "lat": 45.527107649,
+    "lng": 13.568531066,
+    "attribution": "Wikimedia Commons / Piran"
+  },
+  {
+    "id": "loc_010",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BEAUTIFUL%20PANORAMIC%20KOPER%2C%20avtor%20Ubald%20Trnkoczy%20-%20Copy.jpg?width=1200",
+    "lat": 45.547542728,
+    "lng": 13.7306571,
+    "attribution": "Wikimedia Commons / Koper"
+  },
+  {
+    "id": "loc_011",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andorra%20la%20Vella%20-%20view2.jpg?width=1200",
+    "lat": 42.507222222,
+    "lng": 1.522222222,
+    "attribution": "Wikimedia Commons / Andorra la Vella"
+  },
+  {
+    "id": "loc_012",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC%20Downtown%20Manhattan%20Skyline%20seen%20from%20Paulus%20Hook%202019-12-20%20IMG%207347%20FRD%20%28cropped%29.jpg?width=1200",
+    "lat": 40.712777777,
+    "lng": -74.006111111,
+    "attribution": "Wikimedia Commons / New York City"
+  },
+  {
+    "id": "loc_013",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/KingsCollegeChapelWest.jpg?width=1200",
+    "lat": 52.208055555,
+    "lng": 0.1225,
+    "attribution": "Wikimedia Commons / Cambridge"
+  },
+  {
+    "id": "loc_014",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AssenMarkt.JPG?width=1200",
+    "lat": 52.995277777,
+    "lng": 6.560555555,
+    "attribution": "Wikimedia Commons / Assen"
+  },
+  {
+    "id": "loc_015",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wageningen%20old%20city%20ruins.JPG?width=1200",
+    "lat": 51.964444444,
+    "lng": 5.663055555,
+    "attribution": "Wikimedia Commons / Wageningen"
+  },
+  {
+    "id": "loc_016",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuba%20libre%20%286941395159%29.jpg?width=1200",
+    "lat": 23.136666666,
+    "lng": -82.358888888,
+    "attribution": "Wikimedia Commons / Havana"
+  },
+  {
+    "id": "loc_017",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sao%20Paulo%20Skyline%20in%20Brazil.jpg?width=1200",
+    "lat": -23.550394444,
+    "lng": -46.633947222,
+    "attribution": "Wikimedia Commons / São Paulo"
+  },
+  {
+    "id": "loc_018",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlottetown-Stratford%20%28aerial%29%2002.jpg?width=1200",
+    "lat": 46.235277777,
+    "lng": -63.126666666,
+    "attribution": "Wikimedia Commons / Charlottetown"
+  },
+  {
+    "id": "loc_019",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Altes%20Rathaus%20Bonn.jpg?width=1200",
+    "lat": 50.735277777,
+    "lng": 7.102222222,
+    "attribution": "Wikimedia Commons / Bonn"
+  },
+  {
+    "id": "loc_020",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaniwar%20Wada%20Main%20Gate%2001.jpg?width=1200",
+    "lat": 18.521111111,
+    "lng": 73.855277777,
+    "attribution": "Wikimedia Commons / Pune"
+  },
+  {
+    "id": "loc_021",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bazylika%20w%20Bia%C5%82ymstoku%20-%20Emilia%20Ernst.jpg?width=1200",
+    "lat": 53.132355821,
+    "lng": 23.168672448,
+    "attribution": "Wikimedia Commons / Białystok"
+  },
+  {
+    "id": "loc_022",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Juba%20City.jpg?width=1200",
+    "lat": 4.853888888,
+    "lng": 31.5825,
+    "attribution": "Wikimedia Commons / Juba"
+  },
+  {
+    "id": "loc_023",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Upper%20City%20of%20Bergamo.%20View%20from%20Via%20al%20Castello.%20Italy.jpg?width=1200",
+    "lat": 45.695,
+    "lng": 9.67,
+    "attribution": "Wikimedia Commons / Bergamo"
+  },
+  {
+    "id": "loc_024",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Mount%20Titano%20-%20San%20Marino.jpg?width=1200",
+    "lat": 43.932011111,
+    "lng": 12.44845,
+    "attribution": "Wikimedia Commons / San Marino"
+  },
+  {
+    "id": "loc_025",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20the%20Emerald%20of%20buddha%20or%20Wat%20Phra%20Kaew%20%28cropped%29.jpg?width=1200",
+    "lat": 13.75,
+    "lng": 100.516666666,
+    "attribution": "Wikimedia Commons / Bangkok"
+  },
+  {
+    "id": "loc_026",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20City%20Hall%20%2854540726309%29.jpg?width=1200",
+    "lat": 49.610555555,
+    "lng": 6.132777777,
+    "attribution": "Wikimedia Commons / Luxembourg"
+  },
+  {
+    "id": "loc_027",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Castle%20Square%20%2822346p%29.jpg?width=1200",
+    "lat": 52.23,
+    "lng": 21.011111111,
+    "attribution": "Wikimedia Commons / Warsaw"
+  },
+  {
+    "id": "loc_028",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharm%20El%20Sheikh%20Panoramic.jpg?width=1200",
+    "lat": 27.851944444,
+    "lng": 34.305,
+    "attribution": "Wikimedia Commons / Sharm el-Sheikh"
+  },
+  {
+    "id": "loc_029",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitehorse%2C%20Yukon%20in%202019.jpg?width=1200",
+    "lat": 60.717222222,
+    "lng": -135.055833333,
+    "attribution": "Wikimedia Commons / Whitehorse"
+  },
+  {
+    "id": "loc_030",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caracas%20desde%20el%20%C3%A1vila.jpg?width=1200",
+    "lat": 10.506111111,
+    "lng": -66.914444444,
+    "attribution": "Wikimedia Commons / Caracas"
+  },
+  {
+    "id": "loc_031",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/00%20sea%20towers%20%28April%202018%29.jpg?width=1200",
+    "lat": 54.5175,
+    "lng": 18.54,
+    "attribution": "Wikimedia Commons / Gdynia"
+  },
+  {
+    "id": "loc_032",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lakhota%20Tower%20in%20evening%20by%20Rangilo.JPG?width=1200",
+    "lat": 22.47,
+    "lng": 70.07,
+    "attribution": "Wikimedia Commons / Jamnagar"
+  },
+  {
+    "id": "loc_033",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Innsbruck%20-%20panoramio%20%2845%29.jpg?width=1200",
+    "lat": 47.268333333,
+    "lng": 11.393333333,
+    "attribution": "Wikimedia Commons / Innsbruck"
+  },
+  {
+    "id": "loc_034",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iqaluit%20skyline.jpg?width=1200",
+    "lat": 63.749444444,
+    "lng": -68.521666666,
+    "attribution": "Wikimedia Commons / Iqaluit"
+  },
+  {
+    "id": "loc_035",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnhem%20river%202003%2001.jpg?width=1200",
+    "lat": 51.983333333,
+    "lng": 5.916666666,
+    "attribution": "Wikimedia Commons / Arnhem"
+  },
+  {
+    "id": "loc_036",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caserta%20desde%20Casertavecchia%2001.JPG?width=1200",
+    "lat": 41.066667,
+    "lng": 14.333333,
+    "attribution": "Wikimedia Commons / Caserta"
+  },
+  {
+    "id": "loc_037",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Como%20and%20its%20lake.jpg?width=1200",
+    "lat": 45.81025,
+    "lng": 9.086138888,
+    "attribution": "Wikimedia Commons / Como"
+  },
+  {
+    "id": "loc_038",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockholm%20gamlastan%20etc.jpg?width=1200",
+    "lat": 59.329444444,
+    "lng": 18.068611111,
+    "attribution": "Wikimedia Commons / Stockholm"
+  },
+  {
+    "id": "loc_039",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Floating%20city.tif?width=1200",
+    "lat": 45.439722222,
+    "lng": 12.331944444,
+    "attribution": "Wikimedia Commons / Venice"
+  },
+  {
+    "id": "loc_040",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Innenstadt%20Leipzig%20mit%20Thomaskirche%20von%20Panorama%20Tower%202013.jpg?width=1200",
+    "lat": 51.3406321,
+    "lng": 12.3747329,
+    "attribution": "Wikimedia Commons / Leipzig"
+  }
+]
