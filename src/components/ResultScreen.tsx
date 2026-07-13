@@ -1,8 +1,8 @@
 import { MapContainer, TileLayer, Marker, Polyline, useMap } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
-import type { RoundResult } from '../types';
 import { useEffect } from 'react';
+import { useGame } from '../context/GameContext';
 
 // Fix Leaflet's default icon issue in React
 delete (L.Icon.Default.prototype as any)._getIconUrl;
@@ -22,31 +22,30 @@ const actualIcon = new L.Icon({
   shadowSize: [41, 41]
 });
 
-function MapBounds({ result }: { result: RoundResult }) {
+function MapBounds({ actual, guess }: { actual: {lat: number, lng: number}, guess: {lat: number, lng: number} }) {
   const map = useMap();
   useEffect(() => {
-    const bounds = L.latLngBounds(
-      [result.actual.lat, result.actual.lng],
-      [result.guess.lat, result.guess.lng]
-    );
+    const bounds = L.latLngBounds([actual.lat, actual.lng], [guess.lat, guess.lng]);
     map.fitBounds(bounds, { padding: [50, 50] });
-  }, [map, result]);
+  }, [map, actual, guess]);
   return null;
 }
 
-export function ResultScreen({ result, onNextRound }: { result: RoundResult, onNextRound: () => void }) {
+export function ResultScreen() {
+  const { state, dispatch } = useGame();
+  const result = state.guesses[state.guesses.length - 1];
+  
+  if (!result) return null;
+
   let badgeColor = "bg-rose-500 text-rose-50";
   if (result.points > 4000) badgeColor = "bg-emerald-500 text-emerald-50";
   else if (result.points >= 1500) badgeColor = "bg-amber-500 text-amber-950";
 
   return (
-    <div className="w-full max-w-4xl mx-auto flex flex-col bg-slate-800 rounded-xl shadow-2xl overflow-hidden border border-slate-700/50">
-      <div className="flex justify-between items-center p-6 bg-slate-900 border-b border-slate-800">
-        <div className="flex flex-col">
-          <span className="text-slate-400 text-sm uppercase tracking-wider font-bold mb-1">Distance</span>
-          <span className="text-3xl font-bold text-slate-100">{result.distanceKm.toLocaleString(undefined, {maximumFractionDigits: 0})} km</span>
-        </div>
-        <div className={`text-2xl font-bold px-6 py-2 rounded-lg shadow-inner ${badgeColor}`}>
+    <div className="w-full max-w-4xl mx-auto flex flex-col bg-slate-800 rounded shadow-xl overflow-hidden border border-slate-700">
+      <div className="flex justify-between items-center p-4 bg-slate-900 border-b border-slate-700">
+        <div className="text-xl font-bold">Distance: {result.distanceKm.toLocaleString(undefined, {maximumFractionDigits: 0})} km</div>
+        <div className={`text-xl font-bold px-4 py-1 rounded ${badgeColor}`}>
           +{result.points.toLocaleString()} pts
         </div>
       </div>
@@ -80,14 +79,14 @@ export function ResultScreen({ result, onNextRound }: { result: RoundResult, onN
             color="white"
             weight={1.5}
           />
-          <MapBounds result={result} />
+          <MapBounds actual={result.actual} guess={result.guess} />
         </MapContainer>
       </div>
 
-      <div className="p-6 flex justify-end bg-slate-900 border-t border-slate-800">
+      <div className="p-4 flex justify-end bg-slate-900">
         <button 
-          onClick={onNextRound}
-          className="bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 px-10 rounded-lg shadow-[0_4px_14px_0_rgba(37,99,235,0.39)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] transition-all active:scale-95 text-lg"
+          onClick={() => dispatch({ type: 'NEXT_ROUND' })}
+          className="bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded transition-colors"
         >
           Next Round ▶
         </button>

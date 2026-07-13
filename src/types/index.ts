@@ -19,8 +19,10 @@ export interface RoundResult {
 }
 
 export interface GameState {
-  locations: Location[];
-  round: number;
+  currentRound: number; // 1-5
   score: number;
   guesses: RoundResult[];
+  currentLocation: Location | null;
+  roundLocations: Location[];
+  gamePhase: 'playing' | 'result' | 'summary' | 'idle';
 }

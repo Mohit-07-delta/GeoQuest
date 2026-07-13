@@ -1,35 +1,45 @@
-import type { GameState } from '../types';
+import { useGame } from '../context/GameContext';
 
-export function SummaryScreen({ state, onPlayAgain }: { state: GameState, onPlayAgain: () => void }) {
+export function SummaryScreen() {
+  const { state, dispatch } = useGame();
+
+  const handleShare = () => {
+    alert("Share score functionality coming in Phase 3!");
+  };
+
   return (
-    <div className="w-full max-w-2xl mx-auto p-8 bg-slate-800 rounded-xl shadow-2xl border border-slate-700/50">
-      <h1 className="text-4xl font-bold text-center mb-10 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
-        Game Complete
-      </h1>
+    <div className="w-full max-w-2xl mx-auto p-6 bg-slate-800 rounded shadow-xl border border-slate-700">
+      <h1 className="text-4xl font-bold text-center mb-8">Game Complete</h1>
       
-      <div className="bg-slate-900/80 rounded-2xl p-8 mb-10 text-center border border-slate-800 shadow-inner">
-        <div className="text-slate-400 text-sm uppercase tracking-widest font-bold mb-3">Final Score</div>
-        <div className="text-7xl font-mono font-bold text-emerald-400 drop-shadow-sm">
+      <div className="bg-slate-900 rounded p-6 mb-8 text-center border border-slate-700">
+        <div className="text-slate-400 text-sm uppercase tracking-wider mb-2">Final Score</div>
+        <div className="text-6xl font-mono text-emerald-400 font-bold">
           {state.score.toLocaleString()}
         </div>
       </div>
 
-      <div className="space-y-3 mb-10">
+      <div className="space-y-2 mb-8">
         {state.guesses.map((guess, index) => (
-          <div key={index} className="flex justify-between items-center bg-slate-900/50 p-5 rounded-lg border border-slate-700/50 hover:bg-slate-800 transition-colors">
-            <div className="text-slate-400 font-bold uppercase tracking-wider text-sm">Round {index + 1}</div>
-            <div className="font-mono text-slate-300 text-lg">{guess.distanceKm.toLocaleString(undefined, {maximumFractionDigits: 0})} km</div>
-            <div className="font-mono font-bold text-emerald-400 w-28 text-right text-lg">+{guess.points.toLocaleString()}</div>
+          <div key={index} className="flex justify-between items-center bg-slate-900 p-4 rounded border border-slate-700">
+            <div className="text-slate-400 font-bold">Round {index + 1}</div>
+            <div className="font-mono text-slate-300">{guess.distanceKm.toLocaleString(undefined, {maximumFractionDigits: 0})} km</div>
+            <div className="font-mono font-bold text-emerald-400 w-24 text-right">{guess.points.toLocaleString()} pts</div>
           </div>
         ))}
       </div>
 
-      <div className="flex gap-4">
+      <div className="flex gap-4 flex-col sm:flex-row">
         <button 
-          onClick={onPlayAgain}
-          className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-5 px-6 rounded-xl shadow-[0_4px_14px_0_rgba(37,99,235,0.39)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] transition-all active:scale-95 text-xl tracking-wide"
+          onClick={() => dispatch({ type: 'RESET_GAME' })}
+          className="flex-1 bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 px-6 rounded transition-colors"
         >
           Play Again
+        </button>
+        <button 
+          onClick={handleShare}
+          className="flex-1 bg-slate-700 hover:bg-slate-600 text-white font-bold py-4 px-6 rounded transition-colors"
+        >
+          Share Score
         </button>
       </div>
     </div>
